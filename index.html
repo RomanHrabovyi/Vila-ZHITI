@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vila ZHITI — приватна вілла на узбережжі Албанії</title>
+<meta name="description" content="Vila ZHITI — приватна вілла на узбережжі Албанії. 4.9★ (17 відгуків), доступна для гостей з інвалідністю. Перевірте дати та забронюйте." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#booking">Перейти до бронювання</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="wordmark">Vila <em>ZHITI</em></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#story">Огляд</a>
+      <a href="#stay">Про віллу</a>
+      <a href="#gallery">Фото</a>
+      <a href="#trust">Відгуки</a>
+      <a href="#location">Розташування</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#booking" class="btn btn-primary btn-small">Забронювати</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/567641598.jpg?k=823b6102064e8dd96141d0655521963d64f7da5c7791fbc01049e1a077c2c4ff&amp;o="
+           alt="Кам'яний дворик і дерев'яна тераса Vila ZHITI в затінку оливи"
+           class="hero-img" />
+      <div class="hero-scrim"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow eyebrow-light">Приватна вілла · Албанське узбережжя</p>
+      <h1 class="hero-title">Vila ZHITI</h1>
+      <p class="hero-lede">
+        Кам'яний дворик, дерев'яна тераса й затінок оливи —
+        вілла для тих, хто приїхав, щоб нікуди не поспішати.
+      </p>
+
+      <div class="hero-meta">
+        <span class="rating-chip">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="rating-value">4.9</span>
+          <span class="rating-count">17 відгуків</span>
+        </span>
+        <span class="a11y-chip">
+          <svg class="a11y-icon" aria-hidden="true" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="3.4" r="1.8" fill="currentColor"/><path d="M9.6 6.4v4.2l3.3 1.1M9.6 10.6H6.2M9.6 10.6l3 5.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7.4" cy="13.4" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          Доступно для гостей з інвалідністю
+        </span>
+      </div>
+
+      <a href="#booking" class="btn btn-ghost">Переглянути дати</a>
+    </div>
+
+    <!-- Floating booking card -->
+    <div class="booking-card" id="booking">
+      <p class="booking-card-label">Перевірте доступність</p>
+
+      <div class="booking-fields">
+        <div class="field-group dates">
+          <div class="field">
+            <label for="checkin">Заїзд</label>
+            <input type="date" id="checkin" name="checkin" required />
+          </div>
+          <div class="field">
+            <label for="checkout">Виїзд</label>
+            <input type="date" id="checkout" name="checkout" required />
+          </div>
+        </div>
+
+        <div class="field guests-field">
+          <label id="guestsLabel">Гості</label>
+          <div class="stepper" role="group" aria-labelledby="guestsLabel">
+            <button type="button" class="stepper-btn" id="guestsMinus" aria-label="Менше гостей">−</button>
+            <span class="stepper-value" id="guestsValue">2</span>
+            <button type="button" class="stepper-btn" id="guestsPlus" aria-label="Більше гостей">+</button>
+          </div>
+        </div>
+      </div>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="freeCancel" />
+        <span>Лише варіанти з безкоштовним скасуванням</span>
+      </label>
+
+      <div class="booking-price-row">
+        <div class="price-block">
+          <span class="price-value">6 099 ALL</span>
+          <span class="price-note">за ніч · приклад для 6–7 лип.</span>
+        </div>
+        <button type="button" class="btn btn-primary" id="checkAvailability">Перевірити доступність</button>
+      </div>
+      <p class="booking-fineprint">Точні умови оплати й скасування — на сторінці бронювання.</p>
+    </div>
+  </section>
+
+  <!-- STORY / ABOUT -->
+  <section class="story" id="story">
+    <div class="story-grid">
+      <div class="story-lede">
+        <p class="eyebrow">Про віллу</p>
+        <p class="story-text">
+          Vila ZHITI ховається за живоплотом з оливи — кам'яна бруківка,
+          тепле дерево тераси і тиша, яку не порушує нічого, крім вітру
+          з узбережжя. Усередині — простір, створений для довгих
+          сніданків і ще довших вечорів.
+        </p>
+      </div>
+
+      <dl class="fact-list">
+        <div class="fact">
+          <dt>Тип житла</dt>
+          <dd>Вілла цілком</dd>
+        </div>
+        <div class="fact">
+          <dt>Рейтинг</dt>
+          <dd>4.9 <span class="fact-sub">/ 5 · 17 відгуків</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Доступність</dt>
+          <dd>Для гостей з інвалідністю <svg class="a11y-icon" aria-hidden="true" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="3.4" r="1.8" fill="currentColor"/><path d="M9.6 6.4v4.2l3.3 1.1M9.6 10.6H6.2M9.6 10.6l3 5.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7.4" cy="13.4" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></dd>
+        </div>
+        <div class="fact">
+          <dt>Валюта оплати</dt>
+          <dd>Албанський лек <span class="fact-sub">(ALL)</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <p class="eyebrow gallery-eyebrow">Фото</p>
+    <div class="filmstrip">
+      <figure class="film-frame">
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/567641598.jpg?k=823b6102064e8dd96141d0655521963d64f7da5c7791fbc01049e1a077c2c4ff&amp;o="
+             alt="Кам'яний дворик і дерев'яна тераса Vila ZHITI" loading="lazy" />
+        <figcaption>Кам'яний дворик і дерев'яна тераса</figcaption>
+      </figure>
+
+      <div class="film-divider" aria-hidden="true">
+        <span>Камінь</span><span>Дерево</span><span>Олива</span>
+      </div>
+
+      <figure class="film-frame">
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max500/715887423.jpg?k=da7a63732bea8d032900bed5121bcba503f34e6301ae60c8a11220db068c59e7&amp;o="
+             alt="Vila ZHITI ззовні" loading="lazy" />
+        <figcaption>Ще один погляд на віллу</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STAY / VILLA DETAILS -->
+  <section class="stay" id="stay">
+    <div class="stay-inner">
+      <div class="stay-head">
+        <p class="eyebrow">Вілла у вашому розпорядженні</p>
+        <h2>Одна вілла. Ваша, повністю.</h2>
+      </div>
+
+      <div class="stay-body">
+        <ul class="amenity-list">
+          <li>Приватний дворик</li>
+          <li>Тераса для вечері просто неба</li>
+          <li>Безкоштовний Wi-Fi</li>
+          <li>Кухня</li>
+          <li>Кондиціонер</li>
+          <li>Парковка біля вілли</li>
+          <li>Доступність для візочків <svg class="a11y-icon" aria-hidden="true" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="3.4" r="1.8" fill="currentColor"/><path d="M9.6 6.4v4.2l3.3 1.1M9.6 10.6H6.2M9.6 10.6l3 5.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7.4" cy="13.4" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></li>
+        </ul>
+
+        <div class="stay-price-card">
+          <span class="price-value">6 099 ALL</span>
+          <span class="price-note">за ніч</span>
+          <p class="stay-price-fineprint">Кінцева ціна залежить від обраних дат і кількості гостей.</p>
+          <a href="#booking" class="btn btn-primary btn-block">Перевірити дати</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / RATING -->
+  <section class="trust" id="trust">
+    <div class="trust-inner">
+      <span class="trust-number">4.9</span>
+      <div class="trust-copy">
+        <p class="trust-scale">із 5</p>
+        <p class="trust-count">17 відгуків гостей</p>
+        <p class="trust-note">На основі оцінок гостей на Booking.com.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="location" id="location">
+    <div class="location-grid">
+      <div class="location-copy">
+        <p class="eyebrow">Розташування</p>
+        <h2>Узбережжя Албанії</h2>
+        <p>
+          Точну адресу ви отримаєте одразу після підтвердження
+          бронювання — разом з інструкціями щодо заїзду.
+        </p>
+      </div>
+
+      <div class="location-map" aria-hidden="true">
+        <svg viewBox="0 0 400 260" role="img" aria-label="Стилізована карта узбережжя">
+          <path class="map-coast" d="M0,40 C80,10 120,90 200,70 C280,50 320,120 400,90 L400,260 L0,260 Z"/>
+          <path class="map-coast-line" d="M0,40 C80,10 120,90 200,70 C280,50 320,120 400,90" fill="none"/>
+          <circle class="map-pin-dot" cx="214" cy="86" r="6"/>
+          <path class="map-pin" d="M214,60 C226,60 236,70 236,82 C236,98 214,116 214,116 C214,116 192,98 192,82 C192,70 202,60 214,60 Z"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA / INQUIRY FORM -->
+  <section class="inquiry" id="inquiry">
+    <div class="inquiry-inner">
+      <p class="eyebrow eyebrow-light">Забронювати</p>
+      <h2>Надішліть запит на бронювання</h2>
+      <p class="inquiry-sub">Ми відповімо з підтвердженням дат і повною вартістю.</p>
+
+      <form class="inquiry-form" id="inquiryForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="field">
+            <label for="contact">Email або телефон</label>
+            <input type="text" id="contact" name="contact" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="dateIn">Заїзд</label>
+            <input type="date" id="dateIn" name="dateIn" required />
+          </div>
+          <div class="field">
+            <label for="dateOut">Виїзд</label>
+            <input type="date" id="dateOut" name="dateOut" required />
+          </div>
+          <div class="field">
+            <label for="guestsInput">Гості</label>
+            <input type="number" id="guestsInput" name="guestsInput" min="1" value="2" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Повідомлення (необов'язково)</label>
+          <textarea id="message" name="message" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Надіслати запит</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#top" class="wordmark">Vila <em>ZHITI</em></a>
+    <nav class="footer-nav">
+      <a href="#story">Огляд</a>
+      <a href="#stay">Про віллу</a>
+      <a href="#gallery">Фото</a>
+      <a href="#trust">Відгуки</a>
+      <a href="#location">Розташування</a>
+      <a href="#booking">Забронювати</a>
+    </nav>
+    <p class="footer-copy">&copy; <span id="year"></span> Vila ZHITI</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
